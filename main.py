@@ -1,5 +1,5 @@
 import streamlit as st 
-from db_c import conn,cursor
+
 st.title("Media Platform")
 
 login,signup = st.tabs(
@@ -17,8 +17,11 @@ with login:
 
 with signup:
     st.header("SignUp")
+
     with st.form("SignUp_Form"):
+
         name = st.text_input("Name")
         email = st.text_input("Email")
-        password = st.text_input("Password",type="password")
-        btn=st.form_submit_button("SignUp")
+        password = st.text_input("Password", type="password")
+
+        btn = st.form_submit_button("SignUp")
